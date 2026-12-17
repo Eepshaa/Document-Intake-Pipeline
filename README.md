@@ -39,12 +39,8 @@ results/report.xlsx
 
 Requirements: Python 3.10+, the Ollama app running, and at least one model.
 
-```bash
-ollama pull llama3.1:8b
-ollama pull qwen2.5:7b
-
 python -m venv .venv
-.venv\Scripts\activate          # macOS/Linux: source .venv/bin/activate
+.venv\Scripts\activate          
 pip install -r requirements.txt
 ```
 
@@ -69,7 +65,7 @@ Results are saved in `results/`.
 ## Results
 
 Test set: 20 synthetic invoices with mixed date formats, number formats (`1,234.50` vs `1.234,50`), and currency notation (symbol or code).
-Hardware: *[fill in: CPU / GPU / RAM]*.
+Hardware: *[ CPU: i5 / GPU: Intel Iris XE / RAM: 16GB]*.
 
 | Model | Vendor | Invoice no. | Date | Total | Currency | All fields correct | Sent to review | Sec / doc |
 |---|---|---|---|---|---|---|---|---|
@@ -96,8 +92,7 @@ Hardware: *[fill in: CPU / GPU / RAM]*.
 - [ ] Input hardening: value-range validation, input size and timeout limits
 - [ ] Neutralise spreadsheet formulas in exported Excel cells
 - [ ] Harder test set (noisy layouts, missing fields, multiple currencies, injected instructions)
-- [ ] PDF input
-- [ ] Optional folder-watch automation (n8n)
+
 
 ## Security notes
 
@@ -107,4 +102,4 @@ Hardware: *[fill in: CPU / GPU / RAM]*.
 
 ## License
 
-*[choose one, e.g. MIT]*
+*[MIT]*
